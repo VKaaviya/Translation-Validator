@@ -1,0 +1,6 @@
+sno,type,domain,language,sourcetext,giventranslation
+1,UI,Collaboration,hi,"स्लैक में ऐप इंटीग्रेशन की सुविधा होती है, जिससे उपयोगकर्ता अलग अलग अन्य पक्ष के एप्लीकेशन्स जोड़ सकते हैं।","Slack has an app integration feature that allows users to connect various third-party applications."
+2,Documentation,Productivity,hi,"यह दस्तावेज़ उपयोगकर्ताओं को प्लेटफ़ॉर्म की मूल कार्यक्षमताओं को समझने में मदद करता है।","This document helps users understand the basic functionalities of the platform."
+3,Notification,Communication,hi,"सिस्टम स्वचालित रूप से उपयोगकर्ता को नए संदेशों की सूचना देता है।","The system automatically notifies the user of new messages."
+4,Security,Authentication,hi,"उपयोगकर्ता की पहचान सत्यापित करने के लिए दो-स्तरीय प्रमाणीकरण का उपयोग किया जाता है।","Two-factor authentication is used to verify the user's identity."
+5,Performance,Optimization,hi,"कैशिंग तंत्र के उपयोग से एप्लिकेशन की प्रतिक्रिया समय में सुधार होता है।","Using a caching mechanism improves the application's response time."

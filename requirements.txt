@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+python-multipart
+python-dotenv
+requests
+pandas
+torch
+transformers
+sentencepiece
+accelerate
+typing-extensions
+unbabel-comet
+sacrebleu

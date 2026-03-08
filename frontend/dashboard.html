@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="top-bar">
+    <span>Dashboard</span>
+    <button class="profile-btn" onclick="goProfile()">Profile</button>
+</div>
+
+<div class="page">
+
+    <p>Welcome, <b id="user"></b></p>
+
+    <!-- Upload -->
+    <div class="card">
+        <h3>Upload CSV</h3>
+        <input type="file" id="csvFile">
+        <button onclick="uploadCSV()">Upload</button>
+        <p id="uploadMsg"></p>
+    </div>
+    <h3>Row Details</h3>
+    <p><b>Row:</b> <span id="rowCounter">- / -</span></p>
+
+    <!-- Controls -->
+    <div class="controls">
+        <button onclick="prevRow()">Previous</button>
+        <button onclick="nextRow()">Next</button>
+        <button onclick="downloadReport()">Download Report</button>
+    </div>
+
+    <!-- Data Display -->
+    <div class="card">
+        <h3>Row Details</h3>
+        <div class="grid">
+            <div><b>SNo:</b> <span id="sno"></span></div>
+            <div><b>Type:</b> <span id="type"></span></div>
+            <div><b>Domain:</b> <span id="domain"></span></div>
+            <div><b>Language:</b> <span id="language"></span></div>
+        </div>
+
+        <p><b>Source Text</b></p>
+        <textarea id="source" readonly></textarea>
+
+        <p><b>Given Translation</b></p>
+        <textarea id="given" readonly></textarea>
+    </div>
+
+    <!-- Models -->
+    <div class="card">
+        <h3>Model Translations</h3>
+        <div id="models"></div>
+    </div>
+
+    <!-- Result -->
+    <div class="card">
+        <h3>Result</h3>
+        <p><b>Similarity:</b> <span id="similarity"></span></p>
+
+        <button onclick="setResult('Accepted')">Accept</button>
+        <button onclick="setResult('Rejected')">Reject</button>
+
+        <p><b>Status:</b> <span id="result"></span></p>
+    </div>
+    <div class="card">
+    <h3>Ask LLM</h3>
+
+    <button onclick="askLLM()">Explain Translation</button>
+
+    <p><b>LLM Response:</b></p>
+    <div ><textarea id="llmResponse"></textarea>
+    </div>
+</div>
+
+
+
+</div>
+<script src="js/dashboard.js"></script>
+</body>
+</html>

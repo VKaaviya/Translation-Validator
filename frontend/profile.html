@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Profile</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="top-line"></div>
+
+<div class="page">
+
+    <div style="display:flex;align-items:center;gap:20px">
+        <div style="width:70px;height:70px;border-radius:50%;background:#8fb0e8;
+                    display:flex;align-items:center;justify-content:center;font-size:34px">
+            👤
+        </div>
+        <div id="username" style="font-size:26px"></div>
+    </div>
+
+    <h1 style="margin-top:40px">csv files</h1>
+
+    <table style="width:75%;border-collapse:collapse;margin-top:20px">
+        <thead>
+            <tr>
+                <th>s:no</th>
+                <th>file name</th>
+                <th>delete option</th>
+                <th>continue option</th>
+            </tr>
+        </thead>
+        <tbody id="rows"></tbody>
+    </table>
+
+</div>
+
+<script src="js/profile.js"></script>
+</body>
+</html>
